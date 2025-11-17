@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Yashasvini ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #2b1055, #7597de);
+      color: #fff;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-top: 80px;
+      animation: fadeIn 2s ease;
+    }
+
+    p {
+      font-size: 1.2rem;
+      width: 80%;
+      margin: 20px auto;
+      animation: fadeIn 3s ease;
+    }
+
+    .heart {
+      position: fixed;
+      top: -10px;
+      font-size: 2rem;
+      animation: float 5s linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0) translateX(0); }
+      100% { transform: translateY(110vh) translateX(20px); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes reveal {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .button {
+      padding: 15px 30px;
+      background: #fff;
+      color: #2b1055;
+      font-size: 1.1rem;
+      border-radius: 30px;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 30px;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+
+    .button:hover {
+      background: #dedcff;
+    }
+
+    #secretMessage {
+      display: none;
+      font-size: 1.3rem;
+      margin-top: 30px;
+      animation: reveal 1s ease;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating Hearts -->
+  <script>
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.innerHTML = '❤️';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (3 + Math.random() * 3) + 's';
+      document.body.appendChild(heart);
+
+      setTimeout(() => heart.remove(), 6000);
+    }
+    setInterval(createHeart, 300);
+  </script>
+
+  <!-- Background Music -->
+  <audio autoplay loop>
+    <source src="ye_fitoor_mera.mp3" type="audio/mpeg" />
+  </audio>
+
+  <h1>Happy Birthday, Yashasvini ❤️</h1>
+  <p>
+    You are the most beautiful part of my world. Your smile feels like sunrise,
+    your presence feels like peace, and your love feels like home.
+  </p>
+  <p>
+    Today is your day, and I just want to fill it with love, softness, and
+    everything your heart deserves. I hope this small website brings you a big
+    smile.
+  </p>
+
+  <div class="button" onclick="showMessage()">Click Here, My Love 💗</div>
+
+  <div id="secretMessage">
+    You are my favorite feeling, my peace, my softness, and my forever girl. 💞<br>
+    I love you more than words, more than skies, more than everything.
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById('secretMessage').style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
